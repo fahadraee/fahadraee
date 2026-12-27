@@ -7,3 +7,4 @@ I work with startups and growing teams on product design, brand identity, websit
 - [Raee Studio — design and development](https://raeestudio.com/)
 - [Portfolio and case studies](https://raeestudio.com/projects/)
 - [Astro development](https://raeestudio.com/services/astro-development/)
+- [Website launch checklist and measured SEO evidence](https://raeestudio.com/insights/website-launch-checklist-for-funded-startups-seo-aeo-analytics-performance-and-legal/)
